@@ -63,6 +63,53 @@ Offline evaluation used 3,434 queries.
 
 Collaborative filtering outperformed the popularity baseline on all five ranking metrics. Reported 95% bootstrap confidence intervals for improvements were positive. Evaluation coverage refers to the training catalogue of 3,608 products, not the final deployment catalogue of 3,665 products.
 
+## Application Screenshots
+
+### 1. Home Dashboard
+
+The retail intelligence dashboard presents customer distribution,
+product catalogue statistics, customer segments and recommendation
+system information.
+
+![Home Dashboard](screenshots/01_home_dashboard.png)
+
+### 2. Customer Segmentation
+
+Predicts customer segments using Recency, Frequency and Monetary
+values with the trained K-Means clustering model. It also provides
+segment-specific business strategies.
+
+![Customer Segmentation](screenshots/02_customer_segmentation.png)
+
+### 3. Product Recommendations
+
+Allows users to search and select products to discover related
+items using item-based collaborative filtering and cosine similarity.
+
+![Product Recommendations](screenshots/03_product_recommendations.png)
+
+### 4. Top Five Recommended Products
+
+Displays ranked product recommendations with similarity scores,
+historical average prices and customer purchase statistics.
+
+![Recommendation Results](screenshots/04_recommendation_results.png)
+
+### 5. Product Similarity Comparison
+
+Visualizes recommendation similarity scores and provides an option
+to download recommendation results.
+
+![Similarity Comparison](screenshots/05_similarity_comparison.png)
+
+### 6. Model Analytics
+
+Displays clustering evaluation metrics, segment-level silhouette
+scores, recommendation performance and model limitations.
+
+![Model Analytics](screenshots/06_model_analytics.png)
+
+
 ## Application features
 
 - Retail intelligence dashboard with customer distribution charts.
