@@ -204,3 +204,14 @@ Enter Recency = 3, Frequency = 7 and Monetary = 4310 to obtain the High-Value se
 ## Author
 
 Ritik Raj — [GitHub](https://github.com/ritikraj77320)
+
+## Project Documentation
+
+The complete project report covers the dataset, preprocessing,
+exploratory analysis, RFM feature engineering, clustering,
+collaborative filtering, model evaluation, system architecture,
+application development, deployment, limitations and future scope.
+
+- [Final Project Report (PDF)](documentation/Shopper_Spectrum_Project_Report.pdf)
+- [Editable Project Report (Word)](documentation/Shopper_Spectrum_Project_Report.docx)
+
