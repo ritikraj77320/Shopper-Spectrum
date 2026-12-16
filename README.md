@@ -127,6 +127,21 @@ python -m streamlit run app.py
 
 Open http://localhost:8501 in your browser. The packaged application does not require retraining.
 
+## Google Colab Notebook
+
+The complete machine learning development workflow is available
+in the project notebook, including data preprocessing, exploratory
+data analysis, RFM feature engineering, customer segmentation,
+product recommendations, model evaluation, and deployment preparation.
+
+[View Project Notebook](notebooks/Shopper_Spectrum.ipynb)
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ritikraj77320/Shopper-Spectrum/blob/main/notebooks/Shopper_Spectrum.ipynb)
+
+**Note:** Update the dataset and Google Drive paths before executing
+the notebook in a new environment.
+
+
 ## Example usage
 
 Enter Recency = 3, Frequency = 7 and Monetary = 4310 to obtain the High-Value segment. For recommendations, select WHITE HANGING HEART T-LIGHT HOLDER (85123A). Its highest-ranked related product is RED HANGING HEART T-LIGHT HOLDER, with cosine similarity approximately 0.5628.
