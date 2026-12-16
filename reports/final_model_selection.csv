@@ -1,0 +1,3 @@
+Module,Selected_Model,Input_Features,Output,Primary_Metric,Metric_Value,Selection_Status
+Customer Segmentation,K-Means Clustering,"Recency, Frequency, Monetary",Four Customer Segments,Silhouette Score,0.3339182058421721,Selected for Deployment
+Product Recommendation,Item-Based Collaborative Filtering,Product Purchase Interactions,Top 5 Product Recommendations,Hit Rate@5,0.49912638322655795,Selected for Deployment

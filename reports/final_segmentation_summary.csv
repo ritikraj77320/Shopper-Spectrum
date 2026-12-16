@@ -1,0 +1,11 @@
+Metric,Value
+Algorithm,K-Means Clustering
+Total_Customers,4338
+Number_of_Clusters,4
+Silhouette_Score,0.3339182058421721
+Davies_Bouldin_Index,1.0171612062338784
+Calinski_Harabasz_Score,3345.045536012864
+Negative_Silhouette_Customers,87
+Negative_Silhouette_Percentage,2.0055325034578146
+Mean_ARI_With_Original,0.9563028416950548
+Stability_Experiments,10

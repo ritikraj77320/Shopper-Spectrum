@@ -1,0 +1,17 @@
+{
+    "project_name": "Shopper Spectrum",
+    "algorithm": "Item-Based Collaborative Filtering",
+    "similarity_metric": "Cosine Similarity",
+    "interaction_weighting": "Log1p Purchase Quantity",
+    "matrix_format": "CSR",
+    "product_identifier": "StockCode",
+    "total_customers": 4338,
+    "total_products": 3665,
+    "total_interactions": 266792,
+    "matrix_sparsity": 98.3219330803578,
+    "top_n": 5,
+    "recommendation_coverage": 100.0,
+    "full_top5_coverage": 99.86357435197817,
+    "exclude_self_recommendation": true,
+    "minimum_similarity_exclusive": 0.0
+}

@@ -1,0 +1,92 @@
+{
+    "project": "Shopper Spectrum",
+    "version": "1.0",
+    "entry_point": "app.py",
+    "backend": "inference.py",
+    "application_pages": [
+        "Home",
+        "Customer Segmentation",
+        "Product Recommendations",
+        "Model Analytics"
+    ],
+    "validation_checks": {
+        "Home Page": true,
+        "Segmentation Page": true,
+        "Customer Prediction": true,
+        "Recommendation Page": true,
+        "Product Search": true,
+        "Recommendation Generation": true,
+        "Unknown Product Search": true,
+        "Model Analytics Page": true,
+        "Theme Configuration": true,
+        "Requirements Available": true
+    },
+    "files": {
+        "app.py": {
+            "size_bytes": 20309,
+            "sha256": "8924f75b4a7c384caee8e4fc67000060b24a064a15926f75382803440f8a13e0"
+        },
+        "inference.py": {
+            "size_bytes": 6277,
+            "sha256": "6e1fb7fa5270327f46339c704bbb5ad56c434cda96ecfdb27d4a18495d06d509"
+        },
+        ".streamlit/config.toml": {
+            "size_bytes": 203,
+            "sha256": "ea19950d02f1adb1ee20acb28e7bec3b3c5f82aad842d5c568537e2b2caf4fd8"
+        },
+        "requirements.txt": {
+            "size_bytes": 108,
+            "sha256": "4df2059ebabb292ee0bc684507f7968251e076de445a12ced2db46a8bbf9da4a"
+        },
+        "models/kmeans_customer_segmentation.joblib": {
+            "size_bytes": 18463,
+            "sha256": "61bbc98ea3d109ba4413fa466ca13fc438861355fa72e9a8ba0837b6b3eac27d"
+        },
+        "models/rfm_preprocessing_pipeline.joblib": {
+            "size_bytes": 1545,
+            "sha256": "9ffe81ff4fe1e1a8d17a385e623e28fd75085803388713e2657c6a9c19e79531"
+        },
+        "models/cluster_segment_mapping.json": {
+            "size_bytes": 88,
+            "sha256": "b9956a0bf122dc26783744b0782c45b5d112f09737ca3b8663bb2b36ba0c0de0"
+        },
+        "models/segmentation_config.json": {
+            "size_bytes": 991,
+            "sha256": "d9a55ce99f4f08c4b5a10dbd5c34a346a757d294696d022a362434a6c5b07627"
+        },
+        "models/recommendation_config.json": {
+            "size_bytes": 579,
+            "sha256": "f1b54ec73b31b05763b8d1c6299af612e04961adab4fc255a7b05addf66e37d9"
+        },
+        "data/product_catalogue.csv": {
+            "size_bytes": 407825,
+            "sha256": "626e50aa80ec5a28f10293d9917adda32a2997362e30b5bd8a3dc7b43e3684c0"
+        },
+        "data/product_recommendations.csv": {
+            "size_bytes": 1333439,
+            "sha256": "0813c5518ef971e7c23eb2a02a34c1dadf9a9e50821f5e5b376bc21b6249dc85"
+        },
+        "reports/final_model_evaluation_report.json": {
+            "size_bytes": 5177,
+            "sha256": "b8ebf2e32befd766493ffca52983d818e9ed118a45e436d7100e887f912ff695"
+        },
+        "reports/final_recommendation_comparison.csv": {
+            "size_bytes": 541,
+            "sha256": "fed1d53d152791e1c24a84f3afa5c56660880c38e07b3f839e765673f74c17ca"
+        },
+        "reports/segment_silhouette_summary.csv": {
+            "size_bytes": 613,
+            "sha256": "e2e6f43b29e16f4b7d8aaa091d42734da59cafb0399c8e59a099d5b831cd02d7"
+        },
+        ".gitignore": {
+            "size_bytes": 335,
+            "sha256": "d97f4ba0579d927cd93524eb953838e5f6c2959c90b3cbb7a4f0dad19bff13b5"
+        }
+    },
+    "pre_deployment_validation": {
+        "Home Page": true,
+        "Customer Segmentation": true,
+        "Product Recommendations": true,
+        "Model Analytics": true
+    }
+}

@@ -1,0 +1,138 @@
+{
+    "Project": "Shopper Spectrum",
+    "Customer_Segmentation": {
+        "Algorithm": "K-Means Clustering",
+        "Total_Customers": 4338,
+        "Number_of_Clusters": 4,
+        "Silhouette_Score": 0.3339182058421721,
+        "Davies_Bouldin_Index": 1.0171612062338784,
+        "Calinski_Harabasz_Score": 3345.045536012864,
+        "Negative_Silhouette_Customers": 87,
+        "Negative_Silhouette_Percentage": 2.0055325034578146,
+        "Mean_ARI_With_Original": 0.9563028416950548,
+        "Stability_Experiments": 10
+    },
+    "Recommendation_Evaluation": [
+        {
+            "Model": "Collaborative Filtering",
+            "Evaluation_Queries": 3434,
+            "Average_Hits": 0.8410017472335469,
+            "Precision_at_5": 0.1682003494467094,
+            "Recall_at_5": 0.0777983401509937,
+            "Hit_Rate_at_5": 0.49912638322655795,
+            "MRR_at_5": 0.37117064647641235,
+            "NDCG_at_5": 0.2061839121688937,
+            "Unique_Recommended_Products": 2125,
+            "Catalogue_Coverage_Percentage": 58.89689578713969,
+            "Mean_Novelty": 5.628576316357826
+        },
+        {
+            "Model": "Popularity Baseline",
+            "Evaluation_Queries": 3434,
+            "Average_Hits": 0.26557949912638323,
+            "Precision_at_5": 0.05311589982527665,
+            "Recall_at_5": 0.014472886372124776,
+            "Hit_Rate_at_5": 0.21840419336051253,
+            "MRR_at_5": 0.12380605707629586,
+            "NDCG_at_5": 0.05837153715049292,
+            "Unique_Recommended_Products": 6,
+            "Catalogue_Coverage_Percentage": 0.1662971175166297,
+            "Mean_Novelty": 2.5381257639553567
+        }
+    ],
+    "Statistical_Evaluation": [
+        {
+            "Metric": "Precision",
+            "Paired_Queries": 3434,
+            "Unique_Customers": 1961,
+            "CF_Mean": 0.1682003494467094,
+            "Baseline_Mean": 0.053115899825276654,
+            "Mean_Improvement": 0.11508444962143272,
+            "CI_95_Lower": 0.10603810510252613,
+            "CI_95_Upper": 0.12375752114698628,
+            "Positive_Improvement_Supported": true
+        },
+        {
+            "Metric": "Recall",
+            "Paired_Queries": 3434,
+            "Unique_Customers": 1961,
+            "CF_Mean": 0.0777983401509937,
+            "Baseline_Mean": 0.014472886372124776,
+            "Mean_Improvement": 0.06332545377886892,
+            "CI_95_Lower": 0.05728685689450088,
+            "CI_95_Upper": 0.069670465911377,
+            "Positive_Improvement_Supported": true
+        },
+        {
+            "Metric": "Hit_Rate",
+            "Paired_Queries": 3434,
+            "Unique_Customers": 1961,
+            "CF_Mean": 0.49912638322655795,
+            "Baseline_Mean": 0.21840419336051253,
+            "Mean_Improvement": 0.2807221898660454,
+            "CI_95_Lower": 0.25647397543571604,
+            "CI_95_Upper": 0.30495679590517527,
+            "Positive_Improvement_Supported": true
+        },
+        {
+            "Metric": "MRR",
+            "Paired_Queries": 3434,
+            "Unique_Customers": 1961,
+            "CF_Mean": 0.37117064647641235,
+            "Baseline_Mean": 0.12380605707629586,
+            "Mean_Improvement": 0.2473645894001165,
+            "CI_95_Lower": 0.22808478939675614,
+            "CI_95_Upper": 0.2665018725326782,
+            "Positive_Improvement_Supported": true
+        },
+        {
+            "Metric": "NDCG",
+            "Paired_Queries": 3434,
+            "Unique_Customers": 1961,
+            "CF_Mean": 0.2061839121688937,
+            "Baseline_Mean": 0.05837153715049292,
+            "Mean_Improvement": 0.14781237501840078,
+            "CI_95_Lower": 0.13770140873860662,
+            "CI_95_Upper": 0.1585932758132395,
+            "Positive_Improvement_Supported": true
+        }
+    ],
+    "Cold_Start_Analysis": [
+        {
+            "Entity": "Products",
+            "Training_Count": 3608,
+            "Testing_Count": 2797,
+            "Known_Count": 2740,
+            "Cold_Start_Count": 57,
+            "Cold_Start_Percentage": 2.0378977475867
+        },
+        {
+            "Entity": "Customers",
+            "Training_Count": 3935,
+            "Testing_Count": 2005,
+            "Known_Count": 1602,
+            "Cold_Start_Count": 403,
+            "Cold_Start_Percentage": 20.099750623441395
+        }
+    ],
+    "Selected_Models": [
+        {
+            "Module": "Customer Segmentation",
+            "Selected_Model": "K-Means Clustering",
+            "Input_Features": "Recency, Frequency, Monetary",
+            "Output": "Four Customer Segments",
+            "Primary_Metric": "Silhouette Score",
+            "Metric_Value": 0.3339182058421721,
+            "Selection_Status": "Selected for Deployment"
+        },
+        {
+            "Module": "Product Recommendation",
+            "Selected_Model": "Item-Based Collaborative Filtering",
+            "Input_Features": "Product Purchase Interactions",
+            "Output": "Top 5 Product Recommendations",
+            "Primary_Metric": "Hit Rate@5",
+            "Metric_Value": 0.49912638322655795,
+            "Selection_Status": "Selected for Deployment"
+        }
+    ]
+}

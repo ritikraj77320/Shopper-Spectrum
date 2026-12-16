@@ -1,0 +1,37 @@
+{
+    "project": "Shopper Spectrum",
+    "algorithm": "KMeans",
+    "number_of_segments": 4,
+    "total_customers": 4338,
+    "features": [
+        "Recency",
+        "Frequency",
+        "Monetary"
+    ],
+    "segment_mapping": {
+        "0": "Regular",
+        "1": "Occasional",
+        "2": "High-Value",
+        "3": "At-Risk"
+    },
+    "segment_order": [
+        "High-Value",
+        "Regular",
+        "Occasional",
+        "At-Risk"
+    ],
+    "segment_colors": {
+        "High-Value": "#2E8B57",
+        "Regular": "#3498DB",
+        "Occasional": "#F39C12",
+        "At-Risk": "#E74C3C"
+    },
+    "model_file": "kmeans_customer_segmentation.joblib",
+    "preprocessing_file": "rfm_preprocessing_pipeline.joblib",
+    "mapping_file": "cluster_segment_mapping.json",
+    "dataset_file": "customer_segments.csv",
+    "currency": "GBP",
+    "recency_unit": "days",
+    "frequency_unit": "orders",
+    "recency_definition": "Days since last purchase relative to RFM reference date"
+}
